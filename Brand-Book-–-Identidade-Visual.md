@@ -56,3 +56,6 @@ box-shadow: 0 3px 10px rgba(48, 126, 128, 0.25);
 
 ```css
 box-shadow: 0 4px 8px rgba(220, 224, 230, 0.9);
+```
+
+![paleta de cor](https://github.com/user-attachments/assets/76a29a63-8360-4260-906d-029c4fc1722e)
