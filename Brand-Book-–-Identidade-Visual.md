@@ -1,48 +1,58 @@
 # Brand Book – Identidade Visual
 
-Este documento define os padrões visuais do projeto, garantindo consistência, legibilidade e uma experiência agradável para o usuário em todas as páginas do site.
+Este documento define os padrões visuais do projeto, garantindo consistência visual, legibilidade e uma experiência agradável em todo o site.
 
 ---
 
 ## Paleta de Cores
 
-### Cores Principais
+### Cores Base
 
-| Uso | Cor | HEX |
-|---|---|---|
-| Fundo de tela | ![#FFFAEB](https://via.placeholder.com/15/FFFAEB/000000?text=+) | `#FFFAEB` |
-| Texto principal | ![#471C02](https://via.placeholder.com/15/471C02/000000?text=+) | `#471C02` |
+| Uso | HEX |
+|---|---|
+| Fundo principal da tela | `#FFFAEB` |
+| Texto principal | `#471C02` |
+| Texto secundário (apagado) | `#7C3606` |
 
 ---
 
-### Cores Complementares
+### Cores de Interface e Ação
 
-Essas cores devem ser usadas para destaques, botões, links, ícones, estados ativos e elementos interativos.
+Essas cores devem ser usadas para interação, hierarquia visual e destaque, sem competir com o conteúdo.
 
-| Uso sugerido | Cor | HEX |
+| Cor | HEX | Uso recomendado |
 |---|---|---|
-| Destaques leves / hover | ![#78BDBF](https://via.placeholder.com/15/78BDBF/000000?text=+) | `#78BDBF` |
-| Fundos sutis / áreas secundárias | ![#EBFEFF](https://via.placeholder.com/15/EBFEFF/000000?text=+) | `#EBFEFF` |
-| Ações principais / ícones fortes | ![#307E80](https://via.placeholder.com/15/307E80/000000?text=+) | `#307E80` |
+| Primária | `#307E80` | Ações principais, botões primários, títulos de seção, ícones importantes |
+| Secundária | `#78BDBF` | Hover, estados ativos, links, badges e destaques sutis |
+| Suave | `#EBFEFF` | Fundos alternativos, cards, seções secundárias e áreas de respiro |
 
 ---
 
 ## Tipografia
 
-### Texto padrão
+### Texto Principal
 - Cor: `#471C02`
-- Uso: parágrafos, descrições, textos informativos
+- Uso: parágrafos, descrições, conteúdos principais
+
+### Texto Secundário
+- Cor: `#7C3606`
+- Uso: legendas, textos de apoio, placeholders e metadados
 
 ### Títulos
 - Cor: `#307E80` ou `#471C02`
-- Uso: headings, seções e destaques
+- Uso: headings, separação de seções e destaques
 
 ---
 
 ## Elevação e Sombras
 
 ### Box Shadow Padrão
-Usar para cards, modais, botões elevados e seções destacadas.
 
 ```css
 box-shadow: 0 3px 10px rgba(48, 126, 128, 0.25);
+```
+
+### Box Shadow secundaria
+
+```css
+box-shadow: 0 4px 8px rgba(220, 224, 230, 0.9);
